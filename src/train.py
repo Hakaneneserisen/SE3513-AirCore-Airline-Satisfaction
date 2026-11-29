@@ -86,7 +86,7 @@ models = {
 
 results = []
 
-# 5. Eğitim ve Değerlendirme 
+#  Eğitim ve Değerlendirme 
 fig, axes = plt.subplots(3, 3, figsize=(18, 15))
 axes = axes.flatten()
 
