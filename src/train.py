@@ -57,22 +57,22 @@ preprocessor = ColumnTransformer(
 
 # Sınıflandırma
 models = {
-    "Logistic Regression (W2)": LogisticRegression(max_iter=1000, random_state=42),
-    "MLP Neural Network (W3)": MLPClassifier(
+    "Logistic Regression ": LogisticRegression(max_iter=1000, random_state=42),
+    "MLP Neural Network ": MLPClassifier(
         hidden_layer_sizes=(64, 32), activation="relu", batch_size=256,
         max_iter=40, early_stopping=True, random_state=42
     ),
-    "Decision Tree - Entropy (W4)": DecisionTreeClassifier(criterion="entropy", random_state=42),
-    "Bagging Classifier (W5)": BaggingClassifier(
+    "Decision Tree - Entropy ": DecisionTreeClassifier(criterion="entropy", random_state=42),
+    "Bagging Classifier ": BaggingClassifier(
         estimator=DecisionTreeClassifier(criterion="entropy", random_state=42),
         n_estimators=50, random_state=42, n_jobs=-1
     ),
-    "Random Forest - Entropy (W5)": RandomForestClassifier(
+    "Random Forest - Entropy ": RandomForestClassifier(
         n_estimators=100, criterion="entropy", random_state=42, n_jobs=-1
     ),
-    "AdaBoost (W5)": AdaBoostClassifier(n_estimators=100, random_state=42),
-    "XGBoost - Boosting (W5+)": XGBClassifier(eval_metric="logloss", random_state=42, n_jobs=-1),
-    "Linear SVM - Soft Margin (W6)": LinearSVC(C=1.0, random_state=42, max_iter=2000),
+    "AdaBoost ": AdaBoostClassifier(n_estimators=100, random_state=42),
+    "XGBoost - Boosting ": XGBClassifier(eval_metric="logloss", random_state=42, n_jobs=-1),
+    "Linear SVM - Soft Margin ": LinearSVC(C=1.0, random_state=42, max_iter=2000),
     "Voting Ensemble (W5)": VotingClassifier(
         estimators=[
             ("mlp", MLPClassifier(hidden_layer_sizes=(64, 32), activation="relu", batch_size=256, max_iter=40, early_stopping=True, random_state=42)),
@@ -131,7 +131,7 @@ plt.close()
 
 # Sonuçlar
 results_df = pd.DataFrame(results).sort_values(by="F1-Score", ascending=False)
-print("\n=== 9 MODEL KARŞILAŞTIRMA SONUÇLARI ===")
+print("\n===  MODEL KARŞILAŞTIRMA SONUÇLARI ===")
 print(results_df.to_string(index=False))
 results_df.to_csv("outputs/model_results.csv", index=False)
 
@@ -144,4 +144,4 @@ plt.tight_layout()
 plt.savefig("outputs/plots/model_comparison.png", dpi=150)
 plt.close()
 
-print("\nBitti! Tüm sonuçlar 'outputs/model_results.csv' ve 'outputs/plots/' klasörüne kaydedildi.")
+print("\n 'outputs/model_results.csv' ve 'outputs/plots/' .")

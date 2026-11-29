@@ -1,10 +1,10 @@
 Model,Accuracy,Precision,Recall,F1-Score,Time (s)
-Voting Ensemble (W5),0.9618,0.9709,0.9403,0.9553,5.69
-XGBoost - Boosting (W5+),0.9605,0.9672,0.941,0.9539,0.4
-Random Forest - Entropy (W5),0.9595,0.9687,0.937,0.9526,0.75
-Bagging Classifier (W5),0.9576,0.967,0.9343,0.9503,4.38
-MLP Neural Network (W3),0.9562,0.9649,0.933,0.9487,6.16
-Decision Tree - Entropy (W4),0.9442,0.9366,0.9349,0.9357,0.47
-AdaBoost (W5),0.9193,0.9108,0.9026,0.9067,4.63
-Logistic Regression (W2),0.8738,0.8694,0.8349,0.8518,0.35
-Linear SVM - Soft Margin (W6),0.8738,0.8704,0.8338,0.8517,0.39
+Voting Ensemble (W5),0.9618,0.9709,0.9403,0.9553,8.99
+XGBoost - Boosting ,0.9605,0.9672,0.941,0.9539,0.42
+Random Forest - Entropy ,0.9595,0.9687,0.937,0.9526,0.89
+Bagging Classifier ,0.9576,0.967,0.9343,0.9503,4.33
+MLP Neural Network ,0.9562,0.9649,0.933,0.9487,6.14
+Decision Tree - Entropy ,0.9442,0.9366,0.9349,0.9357,0.48
+AdaBoost ,0.9193,0.9108,0.9026,0.9067,4.72
+Logistic Regression ,0.8738,0.8694,0.8349,0.8518,0.24
+Linear SVM - Soft Margin ,0.8738,0.8704,0.8338,0.8517,0.42
